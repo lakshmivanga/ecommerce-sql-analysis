@@ -15,6 +15,7 @@ JOIN payments p ON o.order_id = p.order_id
 WHERE p.payment_status = 'Paid' 
 GROUP BY c.full_name, c.city 
 ORDER BY paid_total DESC;
+
 SELECT
     p.category,
     SUM(oi.quantity) AS units_sold,
